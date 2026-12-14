@@ -1,9 +1,9 @@
 <HTML> 
-<b><I>,<H1>The Hood gourmet Inc.</I>. 
-<H1></b>
+<I>,<H1>The Hood gourmet Inc.</I>. </H1> 
 <body>
-<H2>shareholders </h>
+<H2>shareholders </H> 
 KEFILOE molotsi
-tankisophenias@gmail.com
-<b><I>DIRECTOR</b></I>
+MOLOTSI phenias@gmail.com
+<b>
+<I><b>DIRECTOR</b></I>
 
